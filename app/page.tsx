@@ -14,7 +14,7 @@ export default async function HomePage() {
       {/* Hero */}
       <div className="bg-blue-700 text-white py-12 px-4 text-center">
         <h1 className="text-3xl font-bold mb-2">📚 PR-Ulangan KHU</h1>
-        <p className="text-blue-200 text-lg">Pantau dan akses informasi PR Ananda dengan mudah</p>
+        <p className="text-blue-200 text-lg">Pantau dan akses informasi PR dan Ulangan Ananda dengan mudah</p>
       </div>
 
       {/* Pilih Kelas */}
@@ -46,13 +46,13 @@ export default async function HomePage() {
       <div className="max-w-3xl mx-auto px-4 pb-12 grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div className="bg-white rounded-lg shadow-md p-5 text-center border-t-4 border-blue-500">
           <div className="text-2xl mb-2">📋</div>
-          <h3 className="font-bold text-gray-700">Informasi PR Lengkap</h3>
-          <p className="text-sm text-gray-500 mt-1">Lihat semua PR dengan detail mata pelajaran dan deadline</p>
+          <h3 className="font-bold text-gray-700">Informasi PR dan Ulangan Lengkap</h3>
+          <p className="text-sm text-gray-500 mt-1">Lihat semua PR dan Ulangan dengan detail mata pelajaran dan deadline</p>
         </div>
         <div className="bg-white rounded-lg shadow-md p-5 text-center border-t-4 border-green-500">
           <div className="text-2xl mb-2">👩‍🏫</div>
           <h3 className="font-bold text-gray-700">Panel Guru</h3>
-          <p className="text-sm text-gray-500 mt-1">Guru dapat mengelola PR dengan mudah dan cepat</p>
+          <p className="text-sm text-gray-500 mt-1">Guru dapat mengelola PR dan Ulangan dengan mudah dan cepat</p>
         </div>
         <div className="bg-white rounded-lg shadow-md p-5 text-center border-t-4 border-purple-500">
           <div className="text-2xl mb-2">👨‍💼</div>
