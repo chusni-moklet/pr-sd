@@ -13,7 +13,7 @@ export default async function HomePage() {
 
       {/* Hero */}
       <div className="bg-blue-700 text-white py-12 px-4 text-center">
-        <h1 className="text-3xl font-bold mb-2">📚 PR SD Online</h1>
+        <h1 className="text-3xl font-bold mb-2">📚 PR-Ulangan KHU</h1>
         <p className="text-blue-200 text-lg">Pantau dan akses informasi PR Ananda dengan mudah</p>
       </div>
 
@@ -63,7 +63,7 @@ export default async function HomePage() {
 
       {/* Footer links */}
       <div className="text-center pb-6 text-sm text-gray-400">
-        &copy; PR SD Online
+        &copy; PR-Ulangan KHU
       </div>
     </div>
   )

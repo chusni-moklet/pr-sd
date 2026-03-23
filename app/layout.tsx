@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "PR SD Online",
+  title: "PR-Ulangan KHU",
   description: "Sistem Informasi Pekerjaan Rumah SD",
 };
 

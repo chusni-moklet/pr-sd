@@ -42,7 +42,7 @@ export default function Navbar({ role = 'public' }: NavbarProps) {
     <nav className="bg-blue-700 text-white shadow-md">
       <div className="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
         <Link href="/" className="font-bold text-lg tracking-tight">
-          📚 PR SD Online
+          📚 PR-Ulangan KHU
         </Link>
 
         {/* Desktop menu */}

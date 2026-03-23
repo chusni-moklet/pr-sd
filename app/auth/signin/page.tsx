@@ -45,7 +45,7 @@ export default function SignInPage() {
       <div className="bg-white rounded-lg shadow-md p-8 w-full max-w-sm">
         <div className="text-center mb-6">
           <div className="text-4xl mb-2">📚</div>
-          <h1 className="text-xl font-bold text-gray-800">PR SD Online</h1>
+          <h1 className="text-xl font-bold text-gray-800">PR-Ulangan KHU</h1>
           <p className="text-sm text-gray-500">Login Guru / Admin</p>
         </div>
 
